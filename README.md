@@ -18,8 +18,8 @@ patched ROM.
 
 | | | |
 | --- | --- | --- |
-| ![A wild Baltoy in a trust encounter](screenshots/trust-encounter.png) | ![Claudia: "I'm an AI. I'm still in beta."](screenshots/claudia.png) | ![The Exchange, Valley City's prediction market](screenshots/the-exchange.png) |
-| ![Tithe: "It will ask us to slow down."](screenshots/tithe.png) | ![Crossing the Gilded Gate Bridge](screenshots/gilded-gate-bridge.png) | ![The T. rex at Mount Vista](screenshots/mount-vista.png) |
+| ![A wild Baltoy in a trust encounter](screenshots/trust-encounter.png) | ![Prof. Redwood: "Oops. I think we just had an illegal battle. Hahaha!"](screenshots/illegal-battle.png) | ![The Exchange, Valley City's prediction market](screenshots/the-exchange.png) |
+| ![Gym Leader Cardinal, mid-battle: "Hm. Updating."](screenshots/cardinal.png) | ![Fogshore City's Painted Ladies](screenshots/painted-ladies.png) | ![The T. rex at Mount Vista](screenshots/mount-vista.png) |
 
 ## What you need
 
