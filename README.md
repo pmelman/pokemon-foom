@@ -7,12 +7,19 @@
 A ROM hack of Pokémon Emerald satirizing rationalism, the AI industry and Bay Area culture, set in the region of
 Barria. Two rival labs race toward a Pokémon superintelligence.
 
-**v0.1 (alpha).** Expect bugs, placeholder art and unfinished areas. Saves may not carry over to the next version.
+**v0.2 (beta).** Expect bugs and unfinished areas. Saves may not carry over to the next version.
 
 ## Download
 
-[`pokemon-foom-0.1.bps`](pokemon-foom-0.1.bps) is a patch, not a game. It doesn't include Pokémon Emerald, and we
-can't give you one. Please share the patch, never a patched ROM.
+**[Download the v0.2 patch](https://github.com/pmelman/pokemon-foom/raw/main/pokemon-foom-0.2.bps)** (`pokemon-foom-0.2.bps`)
+
+It's a patch, not a game. It doesn't include Pokémon Emerald, and we can't give you one. Please share the patch, never a
+patched ROM.
+
+| | | |
+| --- | --- | --- |
+| ![A wild Baltoy in a trust encounter](screenshots/trust-encounter.png) | ![Claudia: "I'm an AI. I'm still in beta."](screenshots/claudia.png) | ![The Exchange, Valley City's prediction market](screenshots/the-exchange.png) |
+| ![Tithe: "It will ask us to slow down."](screenshots/tithe.png) | ![Crossing the Gilded Gate Bridge](screenshots/gilded-gate-bridge.png) | ![The T. rex at Mount Vista](screenshots/mount-vista.png) |
 
 ## What you need
 
@@ -30,15 +37,35 @@ ROM and stops if it's the wrong one.
 
 1. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in a browser (nothing to install), or use
    [Flips](https://github.com/Alcaro/Flips/releases).
-2. Choose your Emerald `.gba` as the ROM and `pokemon-foom-0.1.bps` as the patch.
-3. Apply, and save the result, for example as `Pokemon Foom 0.1.gba`.
+2. Choose your Emerald `.gba` as the ROM and `pokemon-foom-0.2.bps` as the patch.
+3. Apply, and save the result, for example as `Pokemon Foom 0.2.gba`.
 
 Then play it in [mGBA](https://mgba.io), or any GBA emulator that runs Pokémon Emerald.
 
-## What's in v0.1
+Start a new game: saves from v0.1 don't work in v0.2.
 
-The first three gyms, from Talltree Town through Sandhill Town, Mount Vista and Valley City to Fogshore City, and
-the routes between them. Later gyms, the Elite Four and the end of the story aren't in yet.
+## What's in v0.2
+
+Four gyms, from Sandhill Town to Hotspring Town. The road past Hotspring Town isn't built yet. Later gyms, the Elite Four
+and the end of the story aren't in either.
+
+New since v0.1:
+
+- **Catching works differently.** Under Proposition 45 you can't battle a wild Pokémon unless it attacks you first. You win
+  its trust with berries and gestures, then throw a ball.
+- **Battle rules changed too.** Your party is healed before and after every trainer battle, you can use two items in each, and
+  if you lose you can try again.
+- **North of Fogshore City:** the Gilded Gate Bridge, Willow Dock, Muir Woods, the dig at Mt. Tam, and Hotspring Town with
+  the fourth gym.
+- **The Exchange** in Valley City, a prediction market with prizes.
+- **A new Pokédex** that lists only what you've seen, with a search and the hints you've collected.
+- **New music:** themes for the title screen, the routes, gym leader battles and more.
+- **Game speed** can be set to 1.5× or 2× in the options.
+
+## Wiki
+
+The [wiki](https://github.com/pmelman/pokemon-foom/wiki) has a walkthrough, every Pokémon's location, changed learnsets, TMs, items and
+puzzle solutions. Spoilers are marked.
 
 ## About the game
 
@@ -48,6 +75,7 @@ the routes between them. Later gyms, the Elite Four and the end of the story are
 - **Gyms** are themed around ideas, not types.
 - **Porygon** is received early and is one of your core Pokemon companions.
 - **Barrail** (Barria's Caltrain) connects the towns.
+- **No HMs.** With the right badge, a Pokémon that could learn the move can use it outside of battle.
 
 ## The map
 
@@ -63,7 +91,7 @@ Please [open an issue](../../issues/new/choose). A bug report or a note on diffi
 
 A good bug report has:
 
-- the game version (`0.1`) and the emulator you used
+- the game version (`0.2`) and the emulator you used
 - where it happened and what you were doing
 - a **save state** (`.ss1`, `.ss2`...) from just before the problem, if you can. It's the easiest way to reproduce a bug.
 
@@ -77,6 +105,8 @@ Pokémon sprites come with pokeemerald-expansion, including fan sprites from Pok
 Beyond Pokémon Sprite Repository in 64x64" and by ezerart, Darkus_Shadow, Princess-Phoenix, shaderr31, Molfang62,
 CarmaNekko, EduarPokeN, Larryturbo, TyranitarDark, Anarlaurendil, Eemeliri, Gerben BSc and lichen. See
 pokeemerald-expansion's changelogs for the full history.
+
+The game contains assets made with AI.
 
 ## Legal
 
